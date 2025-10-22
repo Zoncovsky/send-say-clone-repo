@@ -6,3 +6,20 @@ import { application } from "./application"
 
 import HelloController from "./hello_controller"
 application.register("hello", HelloController)
+
+  function handleScroll() {
+    const nav = document.getElementById('main-nav'); 
+    const scrollThreshold = 100;
+
+    if (nav) {
+      if (window.scrollY > scrollThreshold) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    }
+  }
+
+  window.addEventListener('scroll', handleScroll);
+  document.addEventListener('DOMContentLoaded', handleScroll);
+  document.addEventListener('turbo:load', handleScroll);

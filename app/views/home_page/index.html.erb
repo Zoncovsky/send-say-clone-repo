@@ -1,1 +1,117 @@
-test
+<section class="hero-section d-flex align-items-center">
+  <div class="container hero-container py-5 position-relative">
+    <div class="hero-content">
+      <p class="lead text-danger fw-semibold mb-2">Маркетинговая омниканальная платформа <span class="fw-bold">Sendsay</span></p>
+      <h1 class="fw-bold display-5 mb-4">
+        Автоматизируйте маркетинг<br />
+        и увеличивайте продажи
+      </h1>
+      <p class="lead text-secondary mb-4">
+        Всё, что нужно для коммуникации с клиентами и роста<br />
+        бизнеса — в одной платформе
+      </p>
+      <form class="d-flex justify-content-center align-items-center gap-2 mb-3">
+        <input type="email" class="form-control hero-input" placeholder="Ваш рабочий email" required>
+        <button type="submit" class="btn btn-danger hero-btn fw-semibold px-4">Попробовать бесплатно</button>
+      </form>
+      <div class="form-check justify-content-center d-flex align-items-start">
+        <input class="form-check-input me-2" type="checkbox" value="" id="termsCheck" style="margin-top: 0.35em;">
+        <label class="form-check-label text-muted small" for="termsCheck">
+          Я принимаю <a href="#" class="text-decoration-underline text-muted">условия использования</a> сервиса Sendsay и 
+          <a href="#" class="text-decoration-underline text-muted">правила обработки данных</a>
+        </label>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="d-flex align-items-center">
+  <div class="container py-5 position-relative">
+    <div class="text-left">
+      <h1 class="fw-bold display-5 mb-4">
+        Продукты Sendsay
+      </h1>
+			<p class="lead text-danger fw-semibold mb-2">4 решения под разные задачи</p>
+      <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
+        <div class="shadow-sm mx-auto" style="width: 100%; height: 300px; border-radius: 21px; background-color: #f6edfcff;"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-section {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  /* Арка */
+	.hero-section::after {
+		content: "";
+		position: absolute;
+		width: 80vw;
+		height: 80vw;
+		bottom: 1.5vw;
+		right: 11vw;
+		border-radius: 50%;
+		background: 
+			repeating-conic-gradient(
+				from 2deg,
+				#a51d3d 1deg 2deg,   /* длина рисочки */
+				transparent 2deg 4deg /* расстояние между рисками */
+			);
+		mask: radial-gradient(farthest-side, transparent calc(100% - 3px), black 50%);
+		-webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), black 50%);
+		opacity: 0.5;
+		z-index: 0;
+		pointer-events: none;
+	}
+
+  .hero-container {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .hero-content {
+    text-align: center;
+    padding: 0 15px;
+  }
+
+  .hero-input {
+    width: 250px;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.2s ease;
+  }
+
+  .hero-input:focus {
+    outline: none;
+    border-color: #a51d3d;
+    box-shadow: 0 0 0 2px rgba(165, 29, 61, 0.2);
+  }
+
+  .hero-btn {
+    background-color: #a51d3d;
+    border-color: #a51d3d;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    padding: 10px 20px;
+  }
+
+  .hero-btn:hover {
+    background-color: #8f1834;
+  }
+
+  .lead.text-danger {
+    color: #a51d3d !important;
+  }
+
+  .display-5 {
+    font-weight: 800 !important;
+  }
+</style>
