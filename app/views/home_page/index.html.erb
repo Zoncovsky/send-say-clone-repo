@@ -1,117 +1,243 @@
 <section class="hero-section d-flex align-items-center">
   <div class="container hero-container py-5 position-relative">
-    <div class="hero-content">
-      <p class="lead text-danger fw-semibold mb-2">Маркетинговая омниканальная платформа <span class="fw-bold">Sendsay</span></p>
-      <h1 class="fw-bold display-5 mb-4">
-        Автоматизируйте маркетинг<br />
-        и увеличивайте продажи
-      </h1>
+    <div class="hero-content text-center">
+      <p class="subtit_t lead text-danger fw-semibold mb-2">Маркетинговая омниканальная платформа <span class="fw-bold">Sendsay</span></p>
+      <div class="wrap_tit_sg">
+        <h1 class="fw-bold display-5 mb-4 titl_sec font_unbounded">
+          Автоматизируйте маркетинг<br />
+          и увеличивайте продажи
+        </h1>
+      </div>
       <p class="lead text-secondary mb-4">
         Всё, что нужно для коммуникации с клиентами и роста<br />
         бизнеса — в одной платформе
       </p>
-      <form class="d-flex justify-content-center align-items-center gap-2 mb-3">
-        <input type="email" class="form-control hero-input" placeholder="Ваш рабочий email" required>
-        <button type="submit" class="btn btn-danger hero-btn fw-semibold px-4">Попробовать бесплатно</button>
-      </form>
-      <div class="form-check justify-content-center d-flex align-items-start">
-        <input class="form-check-input me-2" type="checkbox" value="" id="termsCheck" style="margin-top: 0.35em;">
-        <label class="form-check-label text-muted small" for="termsCheck">
-          Я принимаю <a href="#" class="text-decoration-underline text-muted">условия использования</a> сервиса Sendsay и 
-          <a href="#" class="text-decoration-underline text-muted">правила обработки данных</a>
-        </label>
+
+      <div class="mx-auto col-lg-5 col-md-7 col-sm-9"> 
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <input type="email" class="form-control" id="firstName" placeholder="Ваш рабочий email" required> 
+          </div>
+          <div class="col-sm-6">
+            <button type="submit" class="btn btn-danger hero-btn fw-semibold px-4">Попробовать бесплатно</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mx-auto col-lg-5 col-md-7 col-sm-9">
+        <div class="form-check justify-content-center d-flex align-items-start">
+          <input class="form-check-input me-2" type="checkbox" value="" id="termsCheck" style="margin-top: 0.35em;">
+          <label class="form-check-label text-muted small text-start" for="termsCheck">
+            Я принимаю <a href="#" class="text-decoration-underline text-muted">условия использования</a> сервиса Sendsay и 
+            <a href="#" class="text-decoration-underline text-muted">правила обработки данных</a>
+          </label>
+        </div>
       </div>
     </div>
   </div>
 </section>
-<section class="d-flex align-items-center">
-  <div class="container py-5 position-relative">
+<section class="py-5">
+  <div class="container position-relative">
     <div class="text-left">
-      <h1 class="fw-bold display-5 mb-4">
-        Продукты Sendsay
-      </h1>
-			<p class="lead text-danger fw-semibold mb-2">4 решения под разные задачи</p>
-      <div class="d-flex justify-content-center align-items-center gap-2 mb-3">
-        <div class="shadow-sm mx-auto" style="width: 100%; height: 300px; border-radius: 21px; background-color: #f6edfcff;"></div>
+      <div class="mx-auto" style="width: 90%;">
+        <div class="heading_texts style_content">
+          <h1>
+            Продукты Sendsay
+          </h1>
+          <p class="subtitl_headin">4 решения под разные задачи</p>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #f6edfcff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h3 class="product-title">Sendsay Рассылки</h3>
+                <div class="subtitl_content">Для отправки массовых рассылок</div>
+                <p class="mb-5 fs-5">
+                    Верстайте красивые письма в блочном</br> редакторе, собирайте базу подписчиков</br> через формы и отправляйте клиентам</br> персонализированные сообщения
+                </p>
+                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Рассылки 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "main_mailings.png", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #eaf0fdff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Sendsay Маркетинг</h2>
+                <div class="subtitl_content">Для создания омниканальной</br> системы коммуникаций</div>
+                <p class="mb-5 fs-5">Объедините клиентские данные из разных</br> источников в единую базу и отправляйте</br> сообщения в подходящий момент через</br> привычные для пользователей каналы</p>
+                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Маркетинг
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "main_marketing.png", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #fdf4e6ff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Sendsay Транспорт</h2>
+                <div class="subtitl_content">Для доставки email-сообщений</br> через API и SMTP</div>
+                <p class="mb-5 fs-5">Отправляйте большие объёмы массовых</br> и транзакционных писем и следите</br> за доставкой в режиме онлайн</p>
+                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Транспорт
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "main_transport.svg", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #f6edfcff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h3 class="product-title">Sendsay Продажи</h3>
+                <div class="subtitl_content">Для автоматизации онлайн-</br>продаж на основе</br> поведения пользователей</div>
+                <p class="p-text mb-4 fs-6">Получайте больше заявок с сайта</br> при прежнем трафике: ведите клиентов</br> по воронке от первого касания до покупки,</br> уменьшая процент отказа на каждом шаге</p>
+                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Продажи
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </a>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "main_sales.svg", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
+<section class="py-5">
+  <div class="container position-relative">
+    <div class="text-left">
+      <div class="mx-auto" style="width: 90%;">
+        <div class="heading_texts style_content">
+          <h1>
+            Доступ ко всем каналам в одной платформе
+          </h1>
+        </div>
+      </div>
+    </div>
 
-<style>
-  .hero-section {
-    position: relative;
-    min-height: 90vh;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-  }
+    <div class="row row-cols-1 row-cols-md-3 g-4">
 
-  /* Арка */
-	.hero-section::after {
-		content: "";
-		position: absolute;
-		width: 80vw;
-		height: 80vw;
-		bottom: 1.5vw;
-		right: 11vw;
-		border-radius: 50%;
-		background: 
-			repeating-conic-gradient(
-				from 2deg,
-				#a51d3d 1deg 2deg,   /* длина рисочки */
-				transparent 2deg 4deg /* расстояние между рисками */
-			);
-		mask: radial-gradient(farthest-side, transparent calc(100% - 3px), black 50%);
-		-webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), black 50%);
-		opacity: 0.5;
-		z-index: 0;
-		pointer-events: none;
-	}
+      <div class="col">
+        <div class="product-card d-flex flex-column">
+          <div class="card-img-wrapper">
+            <%= image_tag 'main_email.svg', class: 'img-fluid' %>
+          </div>
 
-  .hero-container {
-    position: relative;
-    z-index: 1;
-    max-width: 600px;
-    margin: 0 auto;
-  }
+          <h3 class="product-card-title h5 fw-bold mb-2">Email</h3>
+          <p class="text-secondary mb-4 small">Запустите email-кампании быстро и без программистов</p>
 
-  .hero-content {
-    text-align: center;
-    padding: 0 15px;
-  }
+          <div class="mt-auto"> <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+          </div>
+        </div>
+      </div>
 
-  .hero-input {
-    width: 250px;
-    padding: 10px 14px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    transition: border-color 0.2s ease;
-  }
+      <div class="col">
+        <div class="product-card d-flex flex-column">
+          <div class="card-img-wrapper">
+            <%= image_tag 'main_webpush.svg', class: 'img-fluid' %>
+          </div>
 
-  .hero-input:focus {
-    outline: none;
-    border-color: #a51d3d;
-    box-shadow: 0 0 0 2px rgba(165, 29, 61, 0.2);
-  }
+          <h3 class="product-card-title h5 fw-bold mb-2">Браузерные Push-уведомления</h3>
+          <p class="text-secondary mb-4 small">Оповещайте клиентов о важных событиях через браузер ПК или смартфона</p>
 
-  .hero-btn {
-    background-color: #a51d3d;
-    border-color: #a51d3d;
-    border-radius: 8px;
-    transition: background-color 0.2s ease;
-    padding: 10px 20px;
-  }
+          <div class="mt-auto">
+            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+          </div>
+        </div>
+      </div>
 
-  .hero-btn:hover {
-    background-color: #8f1834;
-  }
+      <div class="col">
+        <div class="product-card d-flex flex-column">
+          <div class="card-img-wrapper">
+            <%= image_tag 'main_sms.svg', class: 'img-fluid' %>
+          </div>
 
-  .lead.text-danger {
-    color: #a51d3d !important;
-  }
+          <h3 class="product-card-title h5 fw-bold mb-2">SMS</h3>
+          <p class="text-secondary mb-4 small">Общайтесь с клиентами по всему миру на любом языке</p>
 
-  .display-5 {
-    font-weight: 800 !important;
-  }
-</style>
+          <div class="mt-auto">
+            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="product-card d-flex flex-column" style="background-color: #f5f5f5; padding: 0; border-radius: 10px; overflow: hidden;">
+          <%= image_tag '4.png', class: 'mobile-push-img', style: "width: 100%; height: auto; display: block;" %>
+          <div style="padding: 15px;">
+            <h3 class="product-card-title h5 fw-bold mb-2 mt-3">Мобильные Push-уведомления</h3>
+            <p class="text-secondary mb-4 small">
+              Отправляйте сообщения на главный экран смартфона через ваше мобильное приложение
+            </p>
+            <div class="mt-auto">
+              <a href="#" class="text-decoration-none fw-semibold small" style="color: #007bff;">Подробнее →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col">
+        <div class="product-card d-flex flex-column">
+          <div class="card-img-wrapper">
+            <%= image_tag 'main_tg.svg', class: 'img-fluid' %>
+          </div>
+
+          <h3 class="product-card-title h5 fw-bold mb-2">Telegram</h3>
+          <p class="text-secondary mb-4 small">Обращайтесь к подписчикам лично через бота в популярном мессенджере</p>
+
+          <div class="mt-auto">
+            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="product-card d-flex flex-column">
+          <div class="card-img-wrapper">
+            <%= image_tag 'main_vk.svg', class: 'img-fluid' %>
+          </div>
+
+          <h3 class="product-card-title h5 fw-bold mb-2">VK</h3>
+          <p class="text-secondary mb-4 small">Ведите диалог с клиентами там, где они проводят больше всего времени</p>
+
+          <div class="mt-auto">
+            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
