@@ -30,6 +30,7 @@
           <div data-controller="flash-messages" data-flash="<%= JSON.dump(flash.to_a) %>"></div>
           <%= yield %>
         </div>
+        <%= render 'layouts/application/footer' %>
       </div>
     </main>
   </body>
