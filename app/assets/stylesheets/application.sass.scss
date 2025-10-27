@@ -351,23 +351,23 @@ svg {
 
 .cta-register-btn {
   background: #a12141;
-    border: 0;
-    border-radius: 8px;
-    color: #fff;
-    font-family: Unbounded, Verdana, Geneva, sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    height: 48px;
-    justify-content: center;
-    letter-spacing: .03em;
-    line-height: 32px;
-    padding: 0 40px;
-    text-align: center;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  font-family: Unbounded, Verdana, Geneva, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: .03em;
+  line-height: 32px;
+  padding: 0 40px;
+  text-align: center;
 }
 
 .cta-register-btn:hover {
   background-color: #5d1326; 
-  border-color: #5d1326;
+  border-color: #ffffff;
   color: white;
 }
 
@@ -564,4 +564,86 @@ svg {
     border-bottom: 1px solid hsla(0, 0%, 100%, .3);
     border-top: 1px solid hsla(0, 0%, 100%, .3);
     padding: 29px 0;
+}
+.subtitl_tarif {
+    color: #a12141;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .05em;
+    line-height: 24px;
+    text-transform: uppercase;
+}
+.titl_sgs_g {
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    margin-bottom: 17px;
+    min-height: 48px;
+}
+.titl_cont_tar {
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    margin-bottom: 12px;
+}
+.card-header {
+      background-color: transparent; /* Убрать фон хедера карточки */
+      border-bottom: none;
+}
+.custom-red-btn {
+    background-color: #A12141; /* Цвет кнопки "Маркетинг" */
+    border-color: #A12141;
+    color: white;
+}
+.custom-red-btn:hover {
+    background-color: #8c1c38;
+    border-color: #8c1c38;
+}
+.custom-outline-red-btn {
+    color: #A12141;
+    border-color: #A12141;
+}
+.custom-outline-red-btn:hover {
+    background-color: #A12141;
+    color: white;
+}
+.text-custom-red {
+    color: #A12141 !important; /* Цвет для цен */
+}
+/* Стиль для активной (выделенной) карточки - "Маркетинг" */
+.card-highlighted {
+    border-color: #A12141 !important;
+    border-width: 2px !important;
+}
+.feature-list li {
+    padding: 0.25rem 0;
+    display: flex;
+    align-items: center;
+}
+.feature-list .check-icon {
+    color: #0d840d; /* Примерный зеленый цвет для галочки */
+    margin-right: 8px;
+    font-weight: bold; /* Эмуляция иконки галочки */
+    font-size: 1.1rem;
+}
+.feature-list .cross-icon {
+    color: #A12141; /* Примерный красный цвет для крестика */
+    margin-right: 8px;
+    font-weight: bold; /* Эмуляция иконки крестика */
+    font-size: 1.1rem;
+}
+.container.bigger_px {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+.left_texts {
+    position: relative;
+    width: 444px;
+    z-index: 2;
+}
+.in_to_form_g, .right_image {
+    position: relative;
+    z-index: 1;
 }

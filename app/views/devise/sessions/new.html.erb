@@ -1,0 +1,72 @@
+<div class="align-items-center">
+  <div class="row no-gutters">
+
+    <div class="col-lg-4 d-flex justify-content-center align-items-center" style="background-color: #f7f7f7; padding: 4rem;">
+      <div style="max-width: 380px; width: 100%;">
+
+        <div class="text-center mb-5">
+          <%= link_to root_path, class: 'navbar-brand d-flex align-items-center' do %>
+            <%= image_tag 'logo.svg', alt: 'Sendsay Logo' %>
+          <% end %>
+        </div>
+
+        <%= form_for(resource, as: resource_name, url: session_path(resource_name)) do |f| %>
+
+          <h6 class="text-muted small mb-1">Email или логин</h6>
+          <div class="mb-3">
+            <%= f.email_field :email,
+                autofocus: true,
+                autocomplete: "email",
+                class: 'form-control'
+            %>
+          </div>
+
+          <h6 class="text-muted small mb-1">Пароль</h6>
+          <div class="mb-3">
+            <%= f.password_field :password,
+                autocomplete: "current-password",
+                class: 'form-control'
+            %>
+          </div>
+
+          <div class="d-grid gap-2 mb-3">
+            <%= f.submit "Войти", class: 'btn btn-danger btn-lg' %>
+          </div>
+
+          <div class="d-flex justify-content-between mb-4">
+            <%= link_to "Забыли пароль?", new_password_path(resource_name), class: 'small text-decoration-none' %>
+            <%= link_to "Вход по шаблону", "#", class: 'small text-decoration-none' %>
+          </div>
+
+          <div class="text-center my-3">
+            <span class="text-muted small">или</span>
+          </div>
+
+          <div class="d-grid gap-2 mb-5">
+            <button type="button" class="btn btn-outline-secondary btn-lg">
+              <span class="me-2"></span>Вход с OpenID
+            </button>
+          </div>
+
+        <% end %>
+
+        <div class="text-center pt-5">
+          <p class="small text-muted">
+            Нет аккаунта? <%= link_to "Зарегистрируйтесь", new_registration_path(resource_name), class: 'fw-bold text-decoration-none' %>
+          </p>
+          <p class="small text-muted mt-4">
+            © 2025 АО «Интернет-Проекты»
+            <%= link_to "English version", "#", class: 'text-muted text-decoration-none' %>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-8 d-none d-lg-flex align-items-center bg-light">
+      <div class="w-100">
+        <%= image_tag 'log_in_right.png',
+          class: 'w-100',
+          alt: 'Illustration for article' %>
+      </div>
+    </div>
+  </div>
+</div>

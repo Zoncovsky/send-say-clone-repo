@@ -22,15 +22,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
   </head>
 
-  <body class="d-flex flex-column min-vh-100">
+  <body>
     <main class="flex-grow-1">
       <div>
-        <%= render 'layouts/application/header' %>
+        <% unless controller_path.start_with?('devise/') %>
+          <%= render 'layouts/application/header' %>
+        <% end %>
         <div> 
           <div data-controller="flash-messages" data-flash="<%= JSON.dump(flash.to_a) %>"></div>
           <%= yield %>
         </div>
-        <%= render 'layouts/application/footer' %>
+        <% unless controller_path.start_with?('devise/') %>
+          <%= render 'layouts/application/footer' %>
+        <% end %>
       </div>
     </main>
   </body>

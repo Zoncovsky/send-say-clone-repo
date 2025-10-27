@@ -1,0 +1,50 @@
+<div class="align-items-center">
+  <div class="row no-gutters">
+
+    <div class="col-lg-4 d-flex justify-content-center align-items-center" style="background-color: #f7f7f7; padding: 4rem;">
+      <div style="max-width: 380px; width: 100%;">
+
+        <div class="text-center mb-5">
+          <%= link_to root_path, class: 'navbar-brand d-flex align-items-center' do %>
+            <%= image_tag 'logo.svg', alt: 'Sendsay Logo' %>
+          <% end %>
+        </div>
+
+        <h1 class="h3 mb-3 fw-normal text-center">Восстановление пароля</h1>
+
+        <%= form_for(resource, as: resource_name, url: password_path(resource_name), html: { method: :post }) do |f| %>
+
+          <h6 class="text-muted small mb-1">Email для получения инструкций</h6>
+          <div class="mb-3">
+            <%= f.email_field :email,
+                autofocus: true,
+                autocomplete: "email",
+                class: 'form-control'
+            %>
+          </div>
+
+          <div class="d-grid gap-2 mb-3">
+            <%= f.submit "Сохранить", class: 'btn btn-danger btn-lg' %>
+          </div>
+        <% end %>
+
+        <div class="text-center pt-5">
+          <p class="small text-muted">
+            Уже есть аккаунт? <%= link_to "Вход", new_user_session_path, class: 'fw-bold text-decoration-none' %>
+          </p>
+          <p class="small text-muted mt-4">
+            © 2025 АО «Интернет-Проекты»
+            <%= link_to "English version", "#", class: 'text-muted text-decoration-none' %>
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-8 d-none d-lg-flex align-items-center bg-light">
+      <div class="w-100">
+        <%= image_tag 'log_in_right.png',
+          class: 'w-100',
+          alt: 'Illustration for article' %>
+      </div>
+    </div>
+  </div>
+</div>
