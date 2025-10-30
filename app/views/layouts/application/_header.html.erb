@@ -10,48 +10,166 @@
 
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
       <ul class="navbar-nav mx-auto">
-        <li class="nav-item dropdown">
+        <li class="nav-item dropdown position-static">
           <a class="nav-link dropdown-toggle menu_ctn_g" href="#" id="featuresDropdown" role="button" data-bs-toggle="dropdown">
             Возможности
           </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Email-рассылки</a></li>
-            <li><a class="dropdown-item" href="#">Автоматизация</a></li>
-          </ul>
+          <div class="dropdown-menu w-100 mt-0 p-4 shadow-lg border-0" style="max-width: 900px; border-radius: 12px;">
+            <div class="row">
+              <div class="col-md-6 border-end left border-danger-subtle">
+                <h6 class="fw-bold mb-3 title_dropdown font_unbounded">Решения</h6>
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <%= link_to 'Sendsay Рассылки →', solutions_mailings_path, class: "read_more_link" %>
+                    <div class="inf_menu_itm">Отправляйте красивые письма и привлекайте больше клиентов</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Sendsay Маркетинг →</a>
+                    <div class="inf_menu_itm">Объедините данные и отправляйте персональные письма</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Sendsay Транспорт →</a>
+                    <div class="inf_menu_itm">API и SMTP для транзакционных рассылок</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Sendsay Продажи →</a>
+                    <div class="inf_menu_itm">Превращайте посетителей сайта в клиентов</div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-md-6">
+                <h6 class="fw-bold mb-3 title_dropdown font_unbounded">Каналы</h6>
+                <ul class="list-unstyled">
+                  <li class="mb-2"><a href="#" class="read_more_link">Email →</a></li>
+                  <li class="mb-2"><a href="#" class="read_more_link">Web Push →</a></li>
+                  <li class="mb-2"><a href="#" class="read_more_link">Mobile Push →</a></li>
+                  <li class="mb-2"><a href="#" class="read_more_link">SMS →</a></li>
+                  <li class="mb-2"><a href="#" class="read_more_link">Telegram →</a></li>
+                  <li class="mb-2"><a href="#" class="read_more_link">VK →</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </li>
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle menu_ctn_g" href="#" id="toolsDropdown" role="button" data-bs-toggle="dropdown">
+        <li class="nav-item dropdown position-static">
+          <a class="nav-link dropdown-toggle menu_ctn_g" href="#" id="featuresDropdown" role="button" data-bs-toggle="dropdown">
             Инструменты
           </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">API</a></li>
-            <li><a class="dropdown-item" href="#">Интеграции</a></li>
-          </ul>
+          <div class="dropdown-menu w-100 mt-0 p-4 shadow-lg border-0" style="max-width: 900px; border-radius: 12px;">
+            <div class="row">
+              <div class="col-md-6">
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Конструктор писем →</a>
+                    <div class="inf_menu_itm">Создавайте письма без дизайнера и разработчика</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Аналитика →</a>
+                    <div class="inf_menu_itm">Смотрите результаты рассылок, изучайте аудиторию и оценивайте возможности роста</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Сегментация →</a>
+                    <div class="inf_menu_itm">Группируйте аудиторию по разным признакам, чтобы точнее попадать в потребности</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Персонализация →</a>
+                    <div class="inf_menu_itm">Автоматически подстраивайте контент писем под интересы клиентов</div>
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul class="list-unstyled">
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Автоматизация →</a>
+                    <div class="inf_menu_itm">Настройте триггерные рассылки, чтобы избавиться от рутины и увеличить конверсию</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Формы →</a>
+                    <div class="inf_menu_itm">Собирайте подписчиков на сайте и получайте больше клиентов при прежнем трафике</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">А/В тесты →</a>
+                    <div class="inf_menu_itm">Узнайте, какие письма эффективнее для вашей аудитории</div>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Обогащение данных →</a>
+                    <div class="inf_menu_itm">Получайте больше данных о клиентах — об их интересах и покупках у конкурентов</div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </li>
 
         <li class="nav-item">
           <%= link_to 'Тарифы', rates_path, class: 'nav-link menu_ctn_g' %>
         </li>
 
-        <li class="nav-item dropdown">
+        <li class="nav-item dropdown position-static">
           <a class="nav-link dropdown-toggle menu_ctn_g" href="#" id="usefulDropdown" role="button" data-bs-toggle="dropdown">
             Полезное
           </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Блог</a></li>
-            <li><a class="dropdown-item" href="#">Справка</a></li>
-          </ul>
+          <div class="dropdown-menu mt-0 p-0 shadow-lg border-0 useful-dropdown">
+            <div class="row g-0">
+              <!-- Левая колонка -->
+              <div class="col-md-6 p-4">
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Блог →</a>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">База знаний →</a>
+                  </li>
+                  <li class="mb-3">
+                    <a href="#" class="read_more_link">Интеграции →</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="col-md-6 useful-right d-flex flex-column justify-content-between">
+                <div class="p-4 text-center">
+                  <%= image_tag 'cpl.svg', alt: 'CPL пример', class: 'img-fluid mb-3', style: 'max-height: 150px;' %>
+                  <div class="fw-semibold text-dark small px-2">
+                    <a href="#" class="read_more_link">CPL в маркетинге: как правильно рассчитать...</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </li>
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle menu_ctn_g" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown">
+        <li class="nav-item dropdown about-dropdown">
+          <a class="nav-link dropdown-toggle menu_ctn_g" href="#">
             О компании
           </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Контакты</a></li>
-            <li><a class="dropdown-item" href="#">Вакансии</a></li>
-          </ul>
+          <div class="dropdown-panel">
+            <div class="dropdown-section m-4">
+              <div class="d-flex align-items-center gap-2">
+                <%= image_tag 'icon_safe.svg', alt: 'Безопасность', class: 'icon-safe' %>
+                <h6 class="mb-0">
+                  <a href="#">Безопасность →</a>
+                </h6>
+              </div>
+              <p class="mt-2">
+                Sendsay — полностью российский сервис,<br>
+                наши серверы расположены на территории РФ
+              </p>
+            </div>
+            <div class="dropdown-section m-4 border-bottom border-1 border-danger-subtle">
+              <h6><a href="#">Контакты →</a></h6>
+            </div>
+
+            <div class="social-icons m-4">
+              <a href="https://t.me/sendsay" target="_blank" rel="noopener" title="Telegram">
+                <i class="bi bi-telegram"></i>
+              </a>
+              <a href="https://youtube.com/@sendsay" target="_blank" rel="noopener" title="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+            </div>
+          </div>
         </li>
       </ul>
 
@@ -141,5 +259,113 @@
     opacity: 1;
     transform: translateY(0);
     visibility: visible;
+  }
+
+  .dropdown-menu h6 {
+    font-size: 16px;
+  }
+
+  .dropdown-menu a:hover {
+    color: #a51d3d;
+  }
+  .title_dropdown {
+    color: #a12141;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 26px;
+    margin-bottom: 16px;
+  }
+  .font_unbounded, button {
+    font-family: Unbounded, Verdana, Geneva, sans-serif;
+  }
+  .read_more_link {
+    background-color: transparent;
+    border: 0;
+    color: #2563eb;
+    font-family: Unbounded, Verdana, Geneva, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: .03em;
+    line-height: 32px;
+    padding: 0;
+  }
+  .inf_menu_itm {
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+  }
+  .useful-dropdown {
+    width: 700px;
+    border-radius: 12px;
+    overflow: hidden;
+    transform: translateY(10px);
+    transition: all 0.25s ease;
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .nav-item.dropdown:hover .useful-dropdown {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .useful-right {
+    background-color: #fdecee; /* нежно-розовый фон как у Sendsay */
+    text-align: center;
+  }
+
+  .read_more_link:hover {
+    color: #a51d3d;
+  }
+  .about-dropdown {
+  position: relative;
+  }
+  .about-dropdown .dropdown-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -150%;
+    width: 500px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    z-index: 10;
+  }
+
+  .about-dropdown:hover .dropdown-panel {
+    display: block;
+  }
+
+  .dropdown-section {
+    margin-bottom: 15px;
+  }
+
+  .dropdown-section h6 {
+    font-weight: 600;
+    color: #333;
+  }
+
+  .dropdown-section p {
+    color: #666;
+    font-size: 14px;
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+  }
+
+  .social-icons a {
+    color: #333;
+    font-size: 20px;
+    transition: color 0.2s ease;
+  }
+
+  .social-icons a:hover {
+    color: #a1002c; /* фірмовий бордовий колір Sendsay */
   }
 </style>

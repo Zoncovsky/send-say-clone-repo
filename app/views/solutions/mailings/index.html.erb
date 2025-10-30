@@ -1,0 +1,333 @@
+<section class="hero-section d-flex align-items-center">
+  <div class="container hero-container py-5 position-relative">
+    <div class="style_circle_1 decor_bg_top1"></div>
+    <div class="style_circle_2 decor_bg_top2"></div>
+    <div class="style_circle_3 decor_bg_top3"></div>
+    <div class="circle_decor 22">
+      <svg width="1419" height="1421" viewBox="0 0 1419 1421" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="circle_line" d="M681 1419.22C1071.98 1434.95 1401.69 1130.53 1417.43 739.279C1433.18 348.026 1128.99 18.0984 738.013 2.36558C347.036 -13.3671 17.3225 291.052 1.57873 682.306C-14.1651 1073.56 290.022 1403.49 681 1419.22Z" stroke="#A12141" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 30"></path>
+          <path class="arrow_point" d="M36.2216 486.531L36.4748 488.734L37.9618 487.086L60.4853 461.982L62.3301 459.923L59.5933 460.322L44.8291 462.486L34.0209 452.186L32.0183 450.279L32.3377 453.026L36.2216 486.531Z" fill="black" stroke="white" stroke-width="2" style="opacity: 1; visibility: inherit; transform-origin: 0px 0px;" data-svg-origin="44.14301986694336 463.7382476806641" transform="matrix(-0.95384,-0.3003,0.3003,-0.95384,1189.62688,1577.5326)"></path>
+      </svg>
+    </div>
+    <div class="hero-content text-center">
+      <div class="decor_points_sg">
+        <%= image_tag "decor_points.svg", class: "img-fluid" %>
+      </div>
+      <p class="subtit_t fw-bold mb-2">Sendsay Рассылки</span></p>
+      <div class="wrap_tit_sg">
+        <h1 class="fw-bold display-5 mb-4 titl_sec font_unbounded">
+          Сервис рассылок для </br> бизнеса
+        </h1>
+      </div>
+      <p class="lead text-secondary mb-4">
+        Всё необходимое для массовых рассылок. Отправляйте красивые письма и привлекайте </br> больше постоянных клиентов
+      </p>
+
+      <div class="mx-auto col-lg-5 col-md-7 col-sm-9"> 
+        <div class="row g-3">
+          <div class="col-sm-6">
+            <input type="email" class="form-control" id="firstName" placeholder="Ваш рабочий email" required> 
+          </div>
+          <div class="col-sm-6">
+            <button type="submit" class="btn btn-danger hero-btn fw-semibold px-4">Начать бесплатно</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mx-auto col-lg-5 col-md-7 col-sm-9">
+        <div class="form-check justify-content-center d-flex align-items-start">
+          <input class="form-check-input me-2" type="checkbox" value="" id="termsCheck" style="margin-top: 0.35em;">
+          <label class="form-check-label text-muted small text-start" for="termsCheck">
+            Я принимаю <a href="#" class="text-decoration-underline text-muted">условия использования</a> сервиса Sendsay и 
+            <a href="#" class="text-decoration-underline text-muted">правила обработки данных</a>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container position-relative">
+    <div class="text-left">
+      <div class="mx-auto" style="width: 90%;">
+        <div class="heading_texts style_content">
+          <h1>
+            Как всё работает
+          </h1>
+          <p class="subtitl_headin">3 шага до первой рассылки</p>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #f6edfcff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h3 class="product-title">Загрузите базу</h3>
+                <p class="mb-5 fs-5">
+                  Cписком или файлом в популярном</br> формате или воспользуйтесь готовыми</br> интеграциями</br>
+                  Мы подскажем, если в базе есть битые</br> адреса, и поможем сопоставить поля  
+                </p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "mailings_how_step1.svg", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #eaf0fdff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Создайте письмо</h2>
+                <div class="subtitl_content">Без программиста и дизайнера</div>
+                <p class="mb-5 fs-5">Визуальный конструктор позволяет собрать</br> email-рассылку самостоятольно. Добавьте</br> текст, картинки и иконки или выберите</br> готовый шаблон</p>
+                <%= link_to rates_path, class: 'text-decoration-none fw-semibold d-inline-block mt-3' do %>
+                  Посмотреть тариф и начните бесплатно →
+                <% end %>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "create_mail.png", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #fdf4e6ff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Проверьте письмо до отправки</h2>
+                <p class="mb-5 fs-5">Покажем, как выглядит ваша email-рассылка</br> на разных устройствах. Убедитесь, что все</br> хорошо, и внесите последние правки</p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "Group_34101.png", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="clients-section py-5 ms-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center ms-5">
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">Отчёт поможет найти точки роста</h2>
+        <p class="lead small">
+          Покажем графики открытий и кликов,</br> статистику по рассылкам и триггерным</br> цепочкам</br>
+          Соберем всё в детальный отчет, чтобы вы</br> могли сразу обсудить его с командой 
+        </p>
+        <%= link_to 'Узнать больше →', '#', class: 'text-decoration-none fw-semibold small' %>
+      </div>
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'analitics.svg', alt: 'Ille', class: 'client-logo logo-ille' %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="clients-section py-5 ms-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center ms-5">
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'bg_mailing-2x.png', alt: 'Ille', class: 'img-fluid' %>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">Так может</br> выглядеть</br> <span style="color: #A12141">ваша рассылка</span></h2>
+        <p class="lead small">
+          Попробуйте создать email-рассылку</br> в конструкторе или воспользуйтесь готовым</br> шаблоном
+        </p>
+        <%= link_to rates_path, class: 'text-decoration-none fw-semibold d-inline-block mt-3' do %>
+          Посмотреть тариф и начните бесплатно →
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="clients-section py-5 ms-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center ms-5">
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'automation.svg', alt: 'Ille', class: 'img-fluid' %>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">Автоматизация</h2>
+        <div class="subtitl_content">Каждый клиент получит подходящее</br> письмо в нужный момент</div>
+        <p class="lead small">
+          Создайте сценарий рассылки, чтобы</br> автоматически знакомить новых подписчиков</br> с продуктом, доводить до продажи теплых</br> клиентов и возвращать ушедших
+        </p>
+        <%= link_to rates_path, class: 'text-decoration-none fw-semibold d-inline-block mt-3' do %>
+          Подробнее про автоматизацию →
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-9 col-lg-7 col-xl-12">
+        <div class="cta-box p-5 rounded-4 text-center">
+          <h2 class="title_form_ce">Повышайте результаты</br> и прибыль</h2>
+          
+          <form class="mx-auto" style="max-width: 700px;">
+            <div class="input-group mb-3">
+              <input type="email" class="form-control cta-email-input" placeholder="Ваш рабочий email" required>
+              <button class="btn cta-register-btn" type="submit">Попробовать бесплатно</button>
+            </div>
+            
+            <div class="form-check justify-content-center d-flex align-items-start small">
+              <input class="form-check-input me-2 cta-checkbox" type="checkbox" value="" id="ctaTermsCheck" required>
+              <label class="form-check-label text-white text-start cta-label" for="ctaTermsCheck">
+                Я принимаю <a href="#" class="text-decoration-underline cta-link">условия использования</a> сервиса Sendsay и 
+                <a href="#" class="text-decoration-underline cta-link">правила обработки данных</a>
+              </label>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div class="inner_integration">
+      <div class="style_circle_2 decor_integr_1"></div>
+      <div class="style_circle_1 decor_integr_2"></div>
+      <div class="decor_dashed_1">
+        <svg width="791" height="586" viewBox="0 0 791 586" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="272.221" cy="407.698" rx="272.221" ry="407.698" transform="matrix(-0.343358 -0.939205 -0.939205 0.343358 871.762 408.343)" stroke="#A12141" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 30"></ellipse>
+        </svg>
+      </div>
+      <div class="decor_dashed_2">
+        <svg width="791" height="586" viewBox="0 0 791 586" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="272.221" cy="407.698" rx="272.221" ry="407.698" transform="matrix(-0.343358 -0.939205 -0.939205 0.343358 871.762 408.343)" stroke="#A12141" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 30"></ellipse>
+        </svg>
+      </div>
+    </div>
+    <div class="container position-relative z-1 mt-10">
+      <div class="row align-items-start justify-content-start">
+        <div class="col-12 text-start mb-5">
+          <h1 class="fw-bold display-6 product-title mb-4 heading_texts style_content" style="margin-bottom: 24px !important;">Готовые интеграции</h1>
+          <p class="lead text-secondary" style="max-width: 650px;">
+            Объедините Sendsay с CRM и CMS и перенесите контакты</br> за пару минут. Не нашли нужную интеграцию? Настройте передачу данных с помощью API
+          </p>
+        </div>
+        <div class="col-12">
+          <div class="row row-cols-2 row-cols-md-4 g-4 justify-content-center">
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3">
+                  <%= image_tag 'main_amo.png', alt: 'amoCRM', class: 'img-fluid' %>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
+              </div>
+            </div>
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3">
+                  <%= image_tag 'main_bitr.png', alt: 'Битрикс24', class: 'img-fluid' %>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
+              </div>
+            </div>
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3">
+                  <%= image_tag 'main_tild.png', alt: 'Tilda Publishing', class: 'img-fluid' %>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
+              </div>
+            </div>
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3 mt-4">
+                  <p class="text-success fw-bold m-0 small">+ API Sendsay</p>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mt-4 ms-2">Подробнее →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 text-center mt-5">
+          <button type="button" class="button_all_integrations">
+            Все готовые интеграции
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div class="container position-relative z-1 mt-10">
+      <div class="row align-items-start justify-content-start">
+        <div class="col-12 text-start mb-5">
+          <h1 class="heading_texts style_content">Стабильность и безопасность</h1>
+        </div>
+      </div>
+      <div class="row justify-content-center g-4">
+        <div class="col-12 col-md-6 col-lg-5">
+          <div class="p-4 rounded-3 h-100" style="position: relative; overflow: hidden;">
+            <div class="d-flex justify-content-start align-items-start mb-3" style="position: relative; z-index: 2;">
+              <%= image_tag 'Sanctions.svg', class: "img-fluid" %>
+            </div>
+            <div class="style_content">
+              <h3 class="fw-bold mb-3">
+                <span class="text-dark">Устойчивость</span><br>
+                <span style="color: #A12141;">к санкциям</span>
+              </h3>
+            </div>
+            <p class="text-secondary mb-0">Наш офис и серверы расположены в России,</br> а цены привязаны к рублю. Исключено</br> влияние зарубежных компаний и сервисов</br> на стабильность платформы</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-5">
+          <div class="p-4 rounded-3 h-100" style="position: relative; overflow: hidden;">
+
+            <div class="d-flex justify-content-start align-items-start mb-3" style="position: relative; z-index: 2;">
+              <%= image_tag 'Your_data_protected.png', class: 'data_image' %>
+            </div>
+
+          <div class="style_content">
+            <h3 class="fw-bold mb-3">
+              <span class="text-dark">Ваши данные</span>
+              <span style="color: #A12141;">защищены</span>
+            </h3>
+          </div>
+          <p class="text-secondary">Прошли проверку служб безопасности</br> топовых банков РФ</p>
+          <a href="#" class="text-decoration-none fw-semibold d-block mt-3" style="color: #007bff;">Узнать про безопасность данных →</a>
+        </div>
+      </div>
+      <div>
+        <div class="style_data_circle_1 circle_sec_sg3"></div>
+        <div class="style_data_circle_2 circle_sec_sg"></div>
+        <div class="style_data_circle_3 circle_sec_sg2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="clients-section py-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">Наши клиенты</h2>
+        <p class="lead small">
+            Нам доверяют как ритейл и малый бизнес, так<br>
+            и банковские и государственные сервисы
+        </p>
+      </div>
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'clients.png', alt: 'Ille', class: 'client-logo logo-ille' %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
