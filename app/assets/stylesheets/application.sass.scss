@@ -20,6 +20,19 @@
     top: -202px;
     z-index: -1;
 }
+.mr_decor_bg_top1 {
+    right: -380px;
+    top: 50px;
+    z-index: 1;
+}
+.mr_decor_bg_top3 {
+    left: -150px;
+    top: -300px;
+    z-index: -1;
+}
+.style_circle_3 {
+    background: radial-gradient(50% 50% at 50% 50%, #eaf0fd 0, hsla(0, 0%, 100%, 0) 100%);
+}
 .circle_decor {
     bottom: -150px;
     left: 50%;
@@ -198,12 +211,23 @@ svg {
     width: 1000px;
     z-index: -1;
 }
+.mr_style_circle_1{
+    border-radius: 50%;
+    height: 1200px;
+    pointer-events: none;
+    position: absolute;
+    width: 1000px;
+    z-index: 1;
+}
 .decor_integr_2 {
     left: -116px;
     z-index: -1;
 }
 
 .style_circle_1 {
+    background: radial-gradient(50% 50% at 50% 50%, #fdf4e6 0, hsla(0, 0%, 100%, 0) 100%);
+}
+.mr_style_circle_1 {
     background: radial-gradient(50% 50% at 50% 50%, #fdf4e6 0, hsla(0, 0%, 100%, 0) 100%);
 }
 .decor_dashed_1 {
@@ -254,9 +278,6 @@ svg {
     left: 270px;
     top: -134px;
     width: 800px;
-}
-.style_circle_3 {
-    background: radial-gradient(50% 50% at 50% 50%, #eaf0fd 0, hsla(0, 0%, 100%, 0) 100%);
 }
 .circle_sec_sg3 {
     height: 800px;

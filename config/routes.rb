@@ -4,6 +4,7 @@ Rails.application.routes.draw do
   root "home_page#index"
   namespace :solutions do
     resources :mailings, only: [:index]
+    resources :marketing, only: [:index]
   end
   resources :rates, only: [:index] do
     collection do
@@ -15,6 +16,8 @@ Rails.application.routes.draw do
       get :stack_overflow
       get :performance
       get :perf_page
+      get :fake_metrics
+      get :send_error_events
     end
   end
   match "test/index", to: "test#index", via: [:get]
