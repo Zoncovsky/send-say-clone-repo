@@ -668,3 +668,49 @@ svg {
     position: relative;
     z-index: 1;
 }
+.in_to_red_numb {
+    background: #a12141;
+    border-radius: 40px;
+    padding: 60px 80px;
+}
+.text-white {
+    color: #fff;
+}
+.wrap_items_gjsg {
+    margin: 0 -15px;
+}
+.item_num_sg {
+    max-width: 33.3333%;
+    padding: 0 15px;
+}
+.titl_sgg {
+    color: #fff;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 110%;
+    margin-bottom: 4px;
+    white-space: nowrap;
+}
+.subtit_sgg {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.decor_combine {
+    left: -204px;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.combine_block {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    padding: 230px 0;
+    position: relative;
+    width: 570px;
+    z-index: 1;
+}

@@ -5,6 +5,15 @@ Rails.application.routes.draw do
   namespace :solutions do
     resources :mailings, only: [:index]
     resources :marketing, only: [:index]
+    resources :transport, only: [:index]
+    resources :sales, only: [:index]
+  end
+  namespace :features do
+    resources :email_delivery, only: [:index]
+    resources :mobilnye_push_uvedomleniya, only: [:index]
+    resources :sms, only: [:index]
+    resources :web_push, only: [:index]
+    resources :telegram, only: [:index]
   end
   resources :rates, only: [:index] do
     collection do

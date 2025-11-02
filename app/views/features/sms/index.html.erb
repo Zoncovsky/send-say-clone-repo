@@ -1,0 +1,380 @@
+<section class="hero-section d-flex align-items-center">
+  <div class="container hero-container py-5 position-relative">
+    <div class="style_circle_1 decor_bg_top1"></div>
+    <div class="style_circle_2 decor_bg_top2"></div>
+    <div class="style_circle_3 decor_bg_top3"></div>
+    <div class="circle_decor 22">
+      <svg width="1419" height="1421" viewBox="0 0 1419 1421" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="circle_line" d="M681 1419.22C1071.98 1434.95 1401.69 1130.53 1417.43 739.279C1433.18 348.026 1128.99 18.0984 738.013 2.36558C347.036 -13.3671 17.3225 291.052 1.57873 682.306C-14.1651 1073.56 290.022 1403.49 681 1419.22Z" stroke="#A12141" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 30"></path>
+        <path class="arrow_point" d="M36.2216 486.531L36.4748 488.734L37.9618 487.086L60.4853 461.982L62.3301 459.923L59.5933 460.322L44.8291 462.486L34.0209 452.186L32.0183 450.279L32.3377 453.026L36.2216 486.531Z" fill="black" stroke="white" stroke-width="2" style="opacity: 1; visibility: inherit; transform-origin: 0px 0px;" data-svg-origin="44.14301986694336 463.7382476806641" transform="matrix(-0.95384,-0.3003,0.3003,-0.95384,1189.62688,1577.5326)"></path>
+      </svg>
+    </div>
+
+    <div class="row align-items-center">
+      <!-- Левая колонка -->
+      <div class="col-lg-6 col-md-6 mb-5 mb-md-0">
+        <div class="hero-content text-start">
+          <div class="decor_points_sg mb-3">
+            <%= image_tag "decor_points.svg", class: "img-fluid" %>
+          </div>
+
+          <p class="subtit_t fw-bold mb-2">SMS рассылки</p>
+
+          <div class="wrap_tit_sg">
+            <h1 class="fw-bold display-5 mb-4 titl_sec font_unbounded">
+              Рассылки SMS-</br>сообщений,</br> которые точно</br> прочитают
+            </h1>
+          </div>
+
+          <p class="lead text-secondary mb-4">
+            Возвращайте тех, кто перестал реагировать на рассылки в</br> других каналах
+          </p>
+
+          <div class="mx-auto mt-4"> 
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <input type="email" class="form-control" id="firstName" placeholder="Ваш рабочий email" required> 
+              </div>
+              <div class="col-sm-6">
+                <button type="submit" class="btn btn-danger hero-btn fw-semibold px-4 w-100">Зарегистрироваться</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-3">
+            <div class="form-check d-flex align-items-start">
+              <input class="form-check-input me-2" type="checkbox" value="" id="termsCheck" style="margin-top: 0.35em;">
+              <label class="form-check-label text-muted small text-start" for="termsCheck">
+                Я принимаю <a href="#" class="text-decoration-underline text-muted">условия использования</a> сервиса Sendsay и 
+                <a href="#" class="text-decoration-underline text-muted">правила обработки данных</a>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Правая колонка -->
+      <div class="col-lg-6 col-md-6 text-center">
+        <%= image_tag 'Main-sms.svg', class: 'img-fluid hero-image' %>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container position-relative">
+    <div class="text-center mb-5">
+      <div class="mx-auto" style="width: 100%;">
+        <div class="mb-5">
+          <div class="row align-items-center ms-4">
+            <div class="col-md-12 text-center">
+              <%= image_tag "sms-1.png", class: "img-fluid" %>
+							<%= image_tag "sms-2.png", class: "img-fluid" %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container position-relative">
+    <div class="text-left">
+      <div class="mx-auto" style="width: 90%;">
+        <div class="heading_texts style_content">
+          <h1>
+            Отправьте первую</br>SMS-рассылку</br>за 3 шага
+          </h1>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #f6edfcff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h3 class="product-title">Заключите договор</br>с Sendsay</h3>
+                <p class="mb-5 fs-5">
+                  Зарегистрируйте имя отправителя и</br> пополните баланс
+                </p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "sms_step1.svg", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #eaf0fdff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Импортируйте базу</br>телефонных номеров</h2>
+                <p class="mb-5 fs-5">Файлом или списком</p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "sms_step2.svg", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #fdf4e6ff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Создайте рассылку</h2>
+                <p class="mb-5 fs-5">Добавьте текст на любом языке в редакторе</br> Sendsay. Отправьте рассылку сразу, по</br> частям, либо поставьте в расписание</p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "sms_step3.png", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container position-relative">
+    <div class="text-left">
+      <div class="mx-auto" style="width: 90%;">
+        <div class="heading_texts style_content">
+          <h1>
+            Инструменты</br> с помощью которых</br> работает SMS-рассылка
+          </h1>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #f6edfcff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h3 class="product-title">VoIP-GSM</h3>
+                <p class="mb-5 fs-5">
+                  Приём и отправка SMS сообщений с</br> помощью VoIP-GSM шлюзов SMS Server на ОС Linux -</br>
+                  управляет множеством GSM-шлюзов,</br> гибкая настройка и логика работы в GSM сетях.
+                </p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "sms-tool-1.jpg", class: "img-fluid rounded" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #eaf0fdff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">Веб-интерфейс</h2>
+                <p class="mb-5 fs-5">
+                  Стандартным инструментом для приема и отправки сообщений в мобильной сети является веб-интерфейс.</br>
+                  Для доступа к нему достаточно зайти на веб-страницу устройства, перейти в раздел отправки СМС и указать линию,</br>
+                  которая будет использована для отправки и приема сообщений. В том же веб-интерфейсе можно организовать отправку и прием USSD.</br>
+                  Отдельного внимания достойна опция отслеживания статуса сообщений, позволяющего удостовериться в том,</br>
+                  что при отправке сообщения или USSD запроса используемая линия не занята и процесс прошел успешно.</br>
+                  Примечательно, что в устройствах серии не предусмотрено отдельного средства получения результатов,</br>
+                  поэтому любые отчеты, будь это ответы USSD или статусы сообщений, получаются в виде XML файла.</br>
+                  Вдобавок к этому пользователям доступен полностью адаптивный SMS сервер, для работы которого используется Apache, MySQL и PHP.</br>
+                  Это стандартное решение от, которое в большей степени подходит для рассылки однотипных сообщений заранее собранным в базе телефонным номерам.</br>
+                </p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "sms-tool-2.jpg", class: "img-fluid rounded" %>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mb-5">
+          <div class="shadow-sm p-5" style="border-radius: 21px; background-color: #fdf4e6ff;">
+            <div class="row align-items-center ms-4">
+              <div class="col-md-6 text-start">
+                <h2 class="product-title">SMS Server</h2>
+                <p class="mb-5 fs-5">
+                  В отличие от стандартного способа, использование SMS сервера имеет ряд преимуществ, а именно:</br>
+                  возможность отправки сообщения с карты или карт конкретного оператора;</br>
+                  функция рассылки сообщений из XML</br>
+                  поддержка XML, созданных в Microsoft Excel</br></br>
+                  Наконец, сервер облегчает ведение мониторинга,</br> поскольку позволяет постоянно следить за</br> текущим балансом карт во избежание лишних затрат</br> или проблем во время очередной рассылки.
+                </p>
+              </div>
+              <div class="col-md-6 text-center">
+                <%= image_tag "sms-tool-3.jpg", class: "img-fluid" %>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="clients-section py-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'Analytics-sms.svg', alt: 'Ille', class: 'client-logo logo-ille' %>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">Отчёт об отправке</h2>
+        <p class="lead small">
+          Оценивайте результаты: после отправки</br> уведомления Sendsay покажет отчёт, чтобы</br> вы могли найти новые точки роста
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="clients-section py-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">API для разработчиков</h2>
+        <p class="lead small">
+          Настройте отправку SMS через API Sendsay
+        </p>
+      </div>
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'APIsms.svg', alt: 'Ille', class: 'client-logo logo-ille' %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div class="inner_integration">
+      <div class="style_circle_2 decor_integr_1"></div>
+      <div class="style_circle_1 decor_integr_2"></div>
+      <div class="decor_dashed_1">
+        <svg width="791" height="586" viewBox="0 0 791 586" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="272.221" cy="407.698" rx="272.221" ry="407.698" transform="matrix(-0.343358 -0.939205 -0.939205 0.343358 871.762 408.343)" stroke="#A12141" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 30"></ellipse>
+        </svg>
+      </div>
+      <div class="decor_dashed_2">
+        <svg width="791" height="586" viewBox="0 0 791 586" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="272.221" cy="407.698" rx="272.221" ry="407.698" transform="matrix(-0.343358 -0.939205 -0.939205 0.343358 871.762 408.343)" stroke="#A12141" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 30"></ellipse>
+        </svg>
+      </div>
+    </div>
+    <div class="container position-relative z-1 mt-10">
+      <div class="row align-items-start justify-content-start">
+        <div class="col-12 text-start mb-5">
+          <h1 class="fw-bold display-6 product-title mb-4 heading_texts style_content" style="margin-bottom: 24px !important;">Готовые интеграции</h1>
+          <p class="lead text-secondary" style="max-width: 650px;">
+            Объедините Sendsay с CRM и CMS и перенесите контакты</br> за пару минут. Не нашли нужную интеграцию? Настройте передачу данных с помощью API
+          </p>
+        </div>
+        <div class="col-12">
+          <div class="row row-cols-2 row-cols-md-4 g-4 justify-content-center">
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3">
+                  <%= image_tag 'main_amo.png', alt: 'amoCRM', class: 'img-fluid' %>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
+              </div>
+            </div>
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3">
+                  <%= image_tag 'main_bitr.png', alt: 'Битрикс24', class: 'img-fluid' %>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
+              </div>
+            </div>
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3">
+                  <%= image_tag 'main_tild.png', alt: 'Tilda Publishing', class: 'img-fluid' %>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
+              </div>
+            </div>
+            <div class="col">
+              <div class="item_integration h-100">
+                <div class="integration-logo mb-3 mt-4">
+                  <p class="text-success fw-bold m-0 small">+ API Sendsay</p>
+                </div>
+                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mt-4 ms-2">Подробнее →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 text-center mt-5">
+          <button type="button" class="button_all_integrations">
+            Все готовые интеграции
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="py-5">
+  <div class="container">
+    <div class="container position-relative z-1 mt-10">
+      <div class="row align-items-start justify-content-start">
+        <div class="col-12 text-start mb-5">
+          <h1 class="heading_texts style_content">Стабильность и безопасность</h1>
+        </div>
+      </div>
+      <div class="row justify-content-center g-4">
+        <div class="col-12 col-md-6 col-lg-5">
+          <div class="p-4 rounded-3 h-100" style="position: relative; overflow: hidden;">
+            <div class="d-flex justify-content-start align-items-start mb-3" style="position: relative; z-index: 2;">
+              <%= image_tag 'Sanctions.svg', class: "img-fluid" %>
+            </div>
+            <div class="style_content">
+              <h3 class="fw-bold mb-3">
+                <span class="text-dark">Устойчивость</span><br>
+                <span style="color: #A12141;">к санкциям</span>
+              </h3>
+            </div>
+            <p class="text-secondary mb-0">Наш офис и серверы расположены в России,</br> а цены привязаны к рублю. Исключено</br> влияние зарубежных компаний и сервисов</br> на стабильность платформы</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-5">
+          <div class="p-4 rounded-3 h-100" style="position: relative; overflow: hidden;">
+
+            <div class="d-flex justify-content-start align-items-start mb-3" style="position: relative; z-index: 2;">
+              <%= image_tag 'Your_data_protected.png', class: 'data_image' %>
+            </div>
+
+          <div class="style_content">
+            <h3 class="fw-bold mb-3">
+              <span class="text-dark">Ваши данные</span>
+              <span style="color: #A12141;">защищены</span>
+            </h3>
+          </div>
+          <p class="text-secondary">Прошли проверку служб безопасности</br> топовых банков РФ</p>
+          <a href="#" class="text-decoration-none fw-semibold d-block mt-3" style="color: #007bff;">Узнать про безопасность данных →</a>
+        </div>
+      </div>
+      <div>
+        <div class="style_data_circle_1 circle_sec_sg3"></div>
+        <div class="style_data_circle_2 circle_sec_sg"></div>
+        <div class="style_data_circle_3 circle_sec_sg2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="clients-section py-5">
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+      <div class="col-lg-5 col-md-4 text-center text-lg-start mb-4 mb-lg-0">
+        <h2 class="left_texts style_content">Наши клиенты</h2>
+        <p class="lead small">
+            Нам доверяют как ритейл и малый бизнес, так<br>
+            и банковские и государственные сервисы
+        </p>
+      </div>
+      <div class="col-lg-7 col-md-8">
+        <div class="client-logos-grid">
+          <%= image_tag 'clients.png', alt: 'Ille', class: 'client-logo logo-ille' %>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
