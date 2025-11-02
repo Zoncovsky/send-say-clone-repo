@@ -273,7 +273,6 @@
                 <div class="integration-logo mb-3">
                   <%= image_tag 'main_amo.png', alt: 'amoCRM', class: 'img-fluid' %>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
               </div>
             </div>
             <div class="col">
@@ -281,7 +280,6 @@
                 <div class="integration-logo mb-3">
                   <%= image_tag 'main_bitr.png', alt: 'Битрикс24', class: 'img-fluid' %>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
               </div>
             </div>
             <div class="col">
@@ -289,7 +287,6 @@
                 <div class="integration-logo mb-3">
                   <%= image_tag 'main_tild.png', alt: 'Tilda Publishing', class: 'img-fluid' %>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
               </div>
             </div>
             <div class="col">
@@ -297,15 +294,9 @@
                 <div class="integration-logo mb-3 mt-4">
                   <p class="text-success fw-bold m-0 small">+ API Sendsay</p>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mt-4 ms-2">Подробнее →</a>
               </div>
             </div>
           </div>
-        </div>
-        <div class="col-12 text-center mt-5">
-          <button type="button" class="button_all_integrations">
-            Все готовые интеграции
-          </button>
         </div>
       </div>
     </div>
@@ -349,7 +340,7 @@
             </h3>
           </div>
           <p class="text-secondary">Прошли проверку служб безопасности</br> топовых банков РФ</p>
-          <a href="#" class="text-decoration-none fw-semibold d-block mt-3" style="color: #007bff;">Узнать про безопасность данных →</a>
+          <%= link_to 'Узнать про безопасность данных →', services_seurity_index_path, class: "text-decoration-none fw-semibold d-block mt-3", style:"color: #007bff;" %>
         </div>
       </div>
       <div>

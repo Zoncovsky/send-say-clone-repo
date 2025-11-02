@@ -68,12 +68,6 @@
                 <p class="mb-5 fs-5">
                     Верстайте красивые письма в блочном</br> редакторе, собирайте базу подписчиков</br> через формы и отправляйте клиентам</br> персонализированные сообщения
                 </p>
-                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Рассылки 
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
               </div>
               <div class="col-md-6 text-center">
                 <%= image_tag "main_mailings.png", class: "img-fluid" %>
@@ -89,12 +83,6 @@
                 <h2 class="product-title">Sendsay Маркетинг</h2>
                 <div class="subtitl_content">Для создания омниканальной</br> системы коммуникаций</div>
                 <p class="mb-5 fs-5">Объедините клиентские данные из разных</br> источников в единую базу и отправляйте</br> сообщения в подходящий момент через</br> привычные для пользователей каналы</p>
-                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Маркетинг
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
               </div>
               <div class="col-md-6 text-center">
                 <%= image_tag "main_marketing.png", class: "img-fluid" %>
@@ -110,12 +98,6 @@
                 <h2 class="product-title">Sendsay Транспорт</h2>
                 <div class="subtitl_content">Для доставки email-сообщений</br> через API и SMTP</div>
                 <p class="mb-5 fs-5">Отправляйте большие объёмы массовых</br> и транзакционных писем и следите</br> за доставкой в режиме онлайн</p>
-                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Транспорт
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
               </div>
               <div class="col-md-6 text-center">
                 <%= image_tag "main_transport.svg", class: "img-fluid" %>
@@ -131,12 +113,6 @@
                 <h3 class="product-title">Sendsay Продажи</h3>
                 <div class="subtitl_content">Для автоматизации онлайн-</br>продаж на основе</br> поведения пользователей</div>
                 <p class="p-text mb-4 fs-6">Получайте больше заявок с сайта</br> при прежнем трафике: ведите клиентов</br> по воронке от первого касания до покупки,</br> уменьшая процент отказа на каждом шаге</p>
-                <a href="#" class="text-decoration-none fw-semibold d-inline-block mt-3">Узнать больше про Sendsay Продажи
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <line x1="5" y1="12" x2="19" y2="12"></line>
-                      <polyline points="12 5 19 12 12 19"></polyline>
-                  </svg>
-                </a>
               </div>
               <div class="col-md-6 text-center">
                 <%= image_tag "main_sales.svg", class: "img-fluid" %>
@@ -171,7 +147,8 @@
           <h3 class="product-card-title h5 fw-bold mb-2">Email</h3>
           <p class="text-secondary mb-4 small">Запустите email-кампании быстро и без программистов</p>
 
-          <div class="mt-auto"> <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+          <div class="mt-auto">
+            <%= link_to 'Подробнее →', features_email_delivery_index_path, class: "read_more_link" %>
           </div>
         </div>
       </div>
@@ -186,7 +163,7 @@
           <p class="text-secondary mb-4 small">Оповещайте клиентов о важных событиях через браузер ПК или смартфона</p>
 
           <div class="mt-auto">
-            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+            <%= link_to 'Подробнее →', features_web_push_index_path, class: "read_more_link" %>
           </div>
         </div>
       </div>
@@ -201,7 +178,7 @@
           <p class="text-secondary mb-4 small">Общайтесь с клиентами по всему миру на любом языке</p>
 
           <div class="mt-auto">
-            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+            <%= link_to 'Подробнее →', features_sms_path, class: "read_more_link" %>
           </div>
         </div>
       </div>
@@ -215,7 +192,7 @@
               Отправляйте сообщения на главный экран смартфона через ваше мобильное приложение
             </p>
             <div class="mt-auto">
-              <a href="#" class="text-decoration-none fw-semibold small" style="color: #007bff;">Подробнее →</a>
+              <%= link_to 'Подробнее →', features_mobilnye_push_uvedomleniya_index_path, class: "read_more_link" %>
             </div>
           </div>
         </div>
@@ -231,7 +208,7 @@
           <p class="text-secondary mb-4 small">Обращайтесь к подписчикам лично через бота в популярном мессенджере</p>
 
           <div class="mt-auto">
-            <a href="#" class="text-decoration-none fw-semibold small">Подробнее →</a>
+            <%= link_to 'Подробнее →', features_telegram_index_path, class: "read_more_link" %>
           </div>
         </div>
       </div>
@@ -284,7 +261,6 @@
                 <div class="integration-logo mb-3">
                   <%= image_tag 'main_amo.png', alt: 'amoCRM', class: 'img-fluid' %>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
               </div>
             </div>
             <div class="col">
@@ -292,7 +268,6 @@
                 <div class="integration-logo mb-3">
                   <%= image_tag 'main_bitr.png', alt: 'Битрикс24', class: 'img-fluid' %>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
               </div>
             </div>
             <div class="col">
@@ -300,7 +275,6 @@
                 <div class="integration-logo mb-3">
                   <%= image_tag 'main_tild.png', alt: 'Tilda Publishing', class: 'img-fluid' %>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mb-3 ms-2">Подробнее →</a>
               </div>
             </div>
             <div class="col">
@@ -308,15 +282,9 @@
                 <div class="integration-logo mb-3 mt-4">
                   <p class="text-success fw-bold m-0 small">+ API Sendsay</p>
                 </div>
-                <a href="#" class="integration-link text-decoration-none fw-semibold d-block mt-4 ms-2">Подробнее →</a>
               </div>
             </div>
           </div>
-        </div>
-        <div class="col-12 text-center mt-5">
-          <button type="button" class="button_all_integrations">
-            Все готовые интеграции
-          </button>
         </div>
       </div>
     </div>
@@ -360,7 +328,7 @@
             </h3>
           </div>
           <p class="text-secondary">Прошли проверку служб безопасности</br> топовых банков РФ</p>
-          <a href="#" class="text-decoration-none fw-semibold d-block mt-3" style="color: #007bff;">Узнать про безопасность данных →</a>
+          <%= link_to 'Узнать про безопасность данных →', services_seurity_index_path, class: "text-decoration-none fw-semibold d-block mt-3", style:"color: #007bff;" %>
         </div>
       </div>
       <div>
@@ -451,11 +419,6 @@
           <p class="text-secondary mb-4 descr_instr truncate_2">
             Полезные статьи и инструкции</br> по настройке – в нашей базе знаний
           </p>
-          <div class="mt-auto">
-            <a href="#" class="text-decoration-none fw-semibold read_more_link">
-              В Базу знаний →
-            </a>
-          </div>
         </div>
       </div>
       <div class="col-12 col-md-6 col-lg-4">
@@ -467,11 +430,6 @@
           <p class="text-secondary mb-4 descr_instr truncate_2">
             В Блоге Sendsay – всё про полезные</br> инструменты и тренды индустрии
           </p>
-          <div class="mt-auto">
-            <a href="#" class="text-decoration-none fw-semibold read_more_link">
-              Читать блог →
-            </a>
-          </div>
         </div>
       </div>
       <div class="col-12 col-md-6 col-lg-4">
@@ -483,11 +441,6 @@
           <p class="text-secondary mb-4 descr_instr truncate_2">
             Как компании улучшают бизнес-</br>показатели с помощью CDP Sendsay
           </p>
-          <div class="mt-auto">
-            <a href="#" class="text-decoration-none fw-semibold read_more_link">
-              Смотреть кейсы →
-            </a>
-          </div>
         </div>
       </div>
     </div>
