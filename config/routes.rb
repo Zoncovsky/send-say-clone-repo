@@ -19,4 +19,5 @@ Rails.application.routes.draw do
     resources :telegram, only: [:index]
   end
   resources :rates, only: [:index]
+  resources :contacts, only: [:index]
 end
