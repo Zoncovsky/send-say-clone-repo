@@ -7,7 +7,7 @@
     <div class="row g-5">
       <div class="col-12">
         <h4 class="mb-3">Персональные данные</h4>
-        <form class="needs-validation" novalidate="">
+        <form id="paymentForm" class="needs-validation" novalidate>
           <div class="row g-3">
             <div class="col-sm-6">
               <label for="firstName" class="form-label">Имя</label>
@@ -38,18 +38,18 @@
             </div>
             <div class="col-md-6">
               <label for="cc-number" class="form-label">Номер карты</label>
-              <input type="text" class="form-control" id="cc-number" required>
-              <div class="invalid-feedback">Номер карты обязателен</div>
+              <input type="text" class="form-control" id="cc-number" placeholder="0000 0000 0000 0000" inputmode="numeric" pattern="\d{4}\s?\d{4}\s?\d{4}\s?\d{4}" maxlength="19" required>
+              <div class="invalid-feedback">Введите корректный номер карты (16 цифр).</div>
             </div>
             <div class="col-md-3">
               <label for="cc-expiration" class="form-label">Дата</label>
-              <input type="text" class="form-control" id="cc-expiration" required>
-              <div class="invalid-feedback">Срок действия обязателен</div>
+              <input  type="text"  class="form-control"  id="cc-expiration"  placeholder="MM/YY"  inputmode="numeric" pattern="(0[1-9]|1[0-2])\/\d{2}" maxlength="5" required>
+              <div class="invalid-feedback">Введите срок действия в формате MM/YY.</div>
             </div>
             <div class="col-md-3">
               <label for="cc-cvv" class="form-label">CVV</label>
-              <input type="text" class="form-control" id="cc-cvv" required>
-              <div class="invalid-feedback">Код безопасности обязателен</div>
+              <input type="text" class="form-control" id="cc-cvv" placeholder="XXX" inputmode="numeric" pattern="\d{3}" maxlength="3" required>
+              <div class="invalid-feedback">Введите корректный CVV (3 цифры).</div>
             </div>
           </div>
 
@@ -61,3 +61,108 @@
     </div>
   </main>
 </div>
+
+<div class="modal fade" id="errorModal" tabindex="-1" aria-labelledby="errorModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="errorModalLabel">Произошла ошибка</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+      <div class="modal-body text-center">
+        <p>Произошла ошибка при обработке платежа.</p>
+        <a href="https://t.me/sendsay_ru" class="btn btn-link" target="_blank">Помощь службы поддержки
+				</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('paymentForm');
+    const errorModalElement = document.getElementById('errorModal');
+    const errorModal = new bootstrap.Modal(errorModalElement);
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (form.checkValidity()) {
+        errorModal.show();
+      } else {
+        form.classList.add('was-validated');
+        alert('Пожалуйста, заполните корректно все поля перед продолжением.');
+      }
+    });
+
+    errorModalElement.addEventListener('hidden.bs.modal', () => {
+      document.body.classList.remove('modal-open');
+      document.querySelectorAll('.modal-backdrop').forEach(el => el.remove());
+      document.body.style.overflow = '';
+    });
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('paymentForm');
+    const ccNumberInput = document.getElementById('cc-number');
+    const errorModal = new bootstrap.Modal(document.getElementById('errorModal'));
+
+    ccNumberInput.addEventListener('input', e => {
+      let value = e.target.value.replace(/\D/g, '');
+      value = value.replace(/(.{4})/g, '$1 ').trim();
+      e.target.value = value;
+    });
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (form.checkValidity()) {
+        errorModal.show();
+      } else {
+        form.classList.add('was-validated');
+        alert('Пожалуйста, заполните все поля перед продолжением.');
+      }
+    });
+  });
+
+  const ccExpirationInput = document.getElementById('cc-expiration');
+
+  ccExpirationInput.addEventListener('input', e => {
+    let value = e.target.value.replace(/\D/g, '');
+    if (value.length >= 3) {
+      value = value.slice(0, 2) + '/' + value.slice(2, 4);
+    }
+    e.target.value = value;
+  });
+
+  ccExpirationInput.addEventListener('blur', e => {
+    const [month, year] = e.target.value.split('/').map(v => parseInt(v, 10));
+    const now = new Date();
+    const currentMonth = now.getMonth() + 1;
+    const currentYear = now.getFullYear() % 100;
+
+    if (!month || !year || month < 1 || month > 12) {
+      e.target.setCustomValidity('Некорректный месяц.');
+    } else if (year < currentYear || (year === currentYear && month < currentMonth)) {
+      e.target.setCustomValidity('Срок действия карты истёк.');
+    } else {
+      e.target.setCustomValidity('');
+    }
+  });
+
+  const ccCvvInput = document.getElementById('cc-cvv');
+
+  ccCvvInput.addEventListener('input', e => {
+    e.target.value = e.target.value.replace(/\D/g, '').slice(0, 3);
+  });
+
+  ccCvvInput.addEventListener('blur', e => {
+    if (e.target.value.length !== 3) {
+      e.target.setCustomValidity('CVV должен содержать 3 цифры.');
+    } else {
+      e.target.setCustomValidity('');
+    }
+  });
+</script>
