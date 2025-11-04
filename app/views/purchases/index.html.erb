@@ -1,0 +1,63 @@
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+  <main class="w-100" style="max-width: 600px;">
+    <div class="py-5 text-center">
+      <h2>Форма оплаты</h2>
+    </div>
+
+    <div class="row g-5">
+      <div class="col-12">
+        <h4 class="mb-3">Персональные данные</h4>
+        <form class="needs-validation" novalidate="">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label for="firstName" class="form-label">Имя</label>
+              <input type="text" class="form-control" id="firstName" required>
+              <div class="invalid-feedback">Имя обязательно.</div>
+            </div>
+            <div class="col-sm-6">
+              <label for="lastName" class="form-label">Фамилия</label>
+              <input type="text" class="form-control" id="lastName" required>
+              <div class="invalid-feedback">Фамилия обязательна.</div>
+            </div>
+            <div class="col-12">
+              <label for="email" class="form-label">Электронная почта</label>
+              <input type="email" class="form-control" id="email" placeholder="email@yandex.ru" required>
+              <div class="invalid-feedback">Электронная почта обязательна.</div>
+            </div>
+          </div>
+
+          <hr class="my-4">
+
+          <h4 class="mb-3">Платежная информация</h4>
+          <div class="row gy-3">
+            <div class="col-md-6">
+              <label for="cc-name" class="form-label">Банк</label>
+              <input type="text" class="form-control" id="cc-name" required>
+              <small class="text-body-secondary">Укажите название банка</small>
+              <div class="invalid-feedback">Название банка обязательно</div>
+            </div>
+            <div class="col-md-6">
+              <label for="cc-number" class="form-label">Номер карты</label>
+              <input type="text" class="form-control" id="cc-number" required>
+              <div class="invalid-feedback">Номер карты обязателен</div>
+            </div>
+            <div class="col-md-3">
+              <label for="cc-expiration" class="form-label">Дата</label>
+              <input type="text" class="form-control" id="cc-expiration" required>
+              <div class="invalid-feedback">Срок действия обязателен</div>
+            </div>
+            <div class="col-md-3">
+              <label for="cc-cvv" class="form-label">CVV</label>
+              <input type="text" class="form-control" id="cc-cvv" required>
+              <div class="invalid-feedback">Код безопасности обязателен</div>
+            </div>
+          </div>
+
+          <hr class="my-4">
+
+          <button class="w-100 btn btn-danger btn-lg" type="submit">Продолжить покупку</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</div>

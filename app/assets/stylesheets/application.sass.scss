@@ -1,4 +1,13 @@
 // Entry point for your Sass build
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  position: relative;
+}
+
 .menu_ctn_g {
   display: block;
     font-family: Unbounded, Verdana, Geneva, sans-serif;
@@ -732,4 +741,109 @@ svg {
 
 .text_primary {
     color: #a12141;
+}
+
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+  .hero-title {
+    font-size: 2rem; /* вместо display-5 */
+    line-height: 1.2;
+  }
+  .hero-btn {
+    padding: 10px 0;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    margin-top: 2rem;
+    padding: 2rem 1rem;
+  }
+  .lead {
+    font-size: 1rem;
+  }
+  .hero-title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    padding: 40px 0;
+  }
+  .hero-title {
+    font-size: 1.5rem;
+  }
+  .subtit_t {
+    font-size: 0.875rem;
+  }
+  .circle_decor,
+  .style_circle_1,
+  .style_circle_2,
+  .style_circle_3 {
+    display: none !important;
+  }
+}
+@media (max-width: 992px) {
+  .clients-section h2 {
+    text-align: center;
+    font-size: 1.75rem;
+  }
+
+  .clients-section p {
+    text-align: center;
+    font-size: 0.95rem;
+  }
+
+  .client-logos-grid {
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .client-logo {
+    max-height: 250px;
+  }
+}
+@media (max-width: 768px) {
+  .clients-section {
+    padding: 3rem 1rem;
+  }
+
+  .clients-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .clients-section p {
+    font-size: 0.9rem;
+  }
+
+  .client-logo {
+    max-height: 245px;
+  }
+}
+@media (max-width: 576px) {
+  .clients-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .clients-section h2 {
+    font-size: 1.3rem;
+  }
+
+  .clients-section p {
+    font-size: 0.85rem;
+  }
+
+  .client-logos-grid {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .client-logo {
+    max-height: 240px;
+  }
 }

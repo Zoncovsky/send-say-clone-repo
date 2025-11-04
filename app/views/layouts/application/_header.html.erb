@@ -81,9 +81,6 @@
               <a href="https://t.me/sendsay" target="_blank" rel="noopener" title="Telegram">
                 <i class="bi bi-telegram"></i>
               </a>
-              <a href="https://youtube.com/@sendsay" target="_blank" rel="noopener" title="YouTube">
-                <i class="bi bi-youtube"></i>
-              </a>
             </div>
           </div>
         </li>
@@ -94,7 +91,7 @@
           <%= link_to 'Выйти', destroy_user_session_path, data: { turbo_method: :delete, turbo_confirm: t('devise.confirm') }, class: 'btn btn-outline-danger fw-semibold px-4' %>
         <% else %>
           <%= link_to "Войти", new_user_session_path, class: 'btn btn-outline-danger fw-semibold px-4 me-2 login-btn' %>
-          <%= link_to "Регистрация", new_user_registration_path, class: 'btn btn-danger fw-semibold px-4 text-white register-btn' %>
+          <%= link_to "Купить", purchases_path, class: 'btn btn-danger fw-semibold px-4 text-white register-btn' %>
         <% end %>
       </div>
     </div>
@@ -228,7 +225,7 @@
   }
 
   .useful-right {
-    background-color: #fdecee; /* нежно-розовый фон как у Sendsay */
+    background-color: #fdecee;
     text-align: center;
   }
 
@@ -282,6 +279,109 @@
   }
 
   .social-icons a:hover {
-    color: #a1002c; /* фірмовий бордовий колір Sendsay */
+    color: #a1002c;
+  }
+  @media (max-width: 991.98px) {
+    .navbar-collapse.show {
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar {
+      background-color: #fff !important;
+    }
+  }
+/* Десктоп: hover-анимации */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.2s ease-in-out;
+    display: block;
+    visibility: hidden;
+    position: absolute;
+  }
+
+  .nav-item.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
+  }
+}
+
+  @media (max-width: 991.98px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+      opacity: 1 !important;
+      transform: none !important;
+      visibility: visible !important;
+    }
+
+    .dropdown-menu {
+      position: static !important;
+      transform: none !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      display: none !important;
+      box-shadow: none !important;
+      background: transparent !important;
+      padding-left: 1rem !important;
+      padding-right: 1rem !important;
+    }
+
+    .dropdown-menu.show {
+      display: block !important;
+    }
+
+    .navbar-collapse {
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+
+    .navbar-collapse.show {
+      background-color: #fff;
+    }
+  }
+  @media (max-width: 991.98px) {
+    .about-dropdown .dropdown-panel {
+      display: none;
+      position: static;
+      width: 100%;
+      box-shadow: none;
+      border-radius: 0;
+      padding: 1rem;
+      background: transparent;
+    }
+
+    .about-dropdown .dropdown-panel.show {
+      display: block;
+    }
   }
 </style>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const navbar = document.getElementById('main-nav');
+
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  });
+  document.addEventListener("turbo:load", function() {
+    const aboutDropdown = document.querySelector(".about-dropdown");
+    const aboutToggle = aboutDropdown?.querySelector(".nav-link.dropdown-toggle");
+    const aboutPanel = aboutDropdown?.querySelector(".dropdown-panel");
+
+    if (aboutToggle && aboutPanel) {
+      aboutToggle.addEventListener("click", function(e) {
+        // На мобилках — просто переключаем
+        if (window.innerWidth < 992) {
+          e.preventDefault();
+          aboutPanel.classList.toggle("show");
+        }
+      });
+    }
+  });
+</script>
