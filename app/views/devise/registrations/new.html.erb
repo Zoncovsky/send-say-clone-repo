@@ -49,9 +49,9 @@
           </div>
 
           <div class="d-grid gap-2 mb-5">
-            <button type="button" class="btn btn-outline-secondary btn-lg">
+            <%= link_to new_user_session_path, class: "btn btn-outline-secondary btn-lg" do %>
               <span class="me-2"></span>Вход с OpenID
-            </button>
+            <% end %>
           </div>
 
         <% end %>

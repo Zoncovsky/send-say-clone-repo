@@ -35,7 +35,7 @@
 
           <div class="d-flex justify-content-between mb-4">
             <%= link_to "Забыли пароль?", new_password_path(resource_name), class: 'small text-decoration-none' %>
-            <%= link_to "Вход по шаблону", "#", class: 'small text-decoration-none' %>
+            <%= link_to "Вход по шаблону", new_user_session_path, class: 'small text-decoration-none' %>
           </div>
 
           <div class="text-center my-3">
@@ -43,9 +43,9 @@
           </div>
 
           <div class="d-grid gap-2 mb-5">
-            <button type="button" class="btn btn-outline-secondary btn-lg">
+            <%= link_to new_user_session_path, class: "btn btn-outline-secondary btn-lg" do %>
               <span class="me-2"></span>Вход с OpenID
-            </button>
+            <% end %>
           </div>
 
         <% end %>
