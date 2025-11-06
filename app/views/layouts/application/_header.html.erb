@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg main-navbar fixed-top py-3" id="main-nav">
   <div class="container">
     <%= link_to root_path, class: 'navbar-brand d-flex align-items-center' do %>
-      <%= image_tag 'logo.svg', alt: 'Sendsay', width: 130, height: 40 %>
+      <%= image_tag 'OTP.png', alt: 'SendsayOTP' %>
     <% end %>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
@@ -10,29 +10,29 @@
 
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
       <ul class="navbar-nav mx-auto">
-        <li class="nav-item dropdown position-static">
-          <a class="nav-link dropdown-toggle menu_ctn_g" href="#" id="featuresDropdown" role="button" data-bs-toggle="dropdown">
+        <li class="nav-item dropdown features-dropdown position-static">
+          <a class="nav-link dropdown-toggle menu_ctn_g" href="#">
             Возможности
           </a>
-          <div class="dropdown-menu w-100 mt-0 p-4 shadow-lg border-0" style="max-width: 900px; border-radius: 12px;">
+          <div class="dropdown-panel w-100 mt-0 p-4 shadow-lg border-0" style="max-width: 900px; border-radius: 12px;">
             <div class="row">
               <div class="col-md-6 border-end left border-danger-subtle">
                 <h6 class="fw-bold mb-3 title_dropdown font_unbounded">Решения</h6>
                 <ul class="list-unstyled">
                   <li class="mb-3">
-                    <%= link_to 'Sendsay Рассылки →', solutions_mailings_path, class: "read_more_link" %>
+                    <%= link_to 'SendsayOTP Рассылки →', solutions_mailings_path, class: "read_more_link" %>
                     <div class="inf_menu_itm">Отправляйте красивые письма и привлекайте больше клиентов</div>
                   </li>
                   <li class="mb-3">
-                    <%= link_to 'Sendsay Маркетинг →', solutions_marketing_index_path, class: "read_more_link" %>
+                    <%= link_to 'SendsayOTP Маркетинг →', solutions_marketing_index_path, class: "read_more_link" %>
                     <div class="inf_menu_itm">Объедините данные и отправляйте персональные письма</div>
                   </li>
                   <li class="mb-3">
-                    <%= link_to 'Sendsay Транспорт →', solutions_transport_index_path, class: "read_more_link" %>
+                    <%= link_to 'SendsayOTP Транспорт →', solutions_transport_index_path, class: "read_more_link" %>
                     <div class="inf_menu_itm">API и SMTP для транзакционных рассылок</div>
                   </li>
                   <li class="mb-3">
-                    <%= link_to 'Sendsay Продажи →', solutions_sales_path, class: "read_more_link" %>
+                    <%= link_to 'SendsayOTP Продажи →', solutions_sales_path, class: "read_more_link" %>
                     <div class="inf_menu_itm">Превращайте посетителей сайта в клиентов</div>
                   </li>
                 </ul>
@@ -69,7 +69,7 @@
                 </h6>
               </div>
               <p class="mt-2">
-                Sendsay — полностью российский сервис,<br>
+                SendsayOTP — полностью российский сервис,<br>
                 наши серверы расположены на территории РФ
               </p>
             </div>
@@ -356,6 +356,57 @@
       display: block;
     }
   }
+  .features-dropdown {
+    position: relative;
+  }
+  .features-dropdown .dropdown-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0 !important;
+    right: 0 !important;
+    transform: none !important;
+    margin: 0 auto;
+    width: 900px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    padding: 20px;
+    z-index: 10;
+    transition: all 0.25s ease;
+    opacity: 0;
+    visibility: hidden;
+  }
+  .features-dropdown:hover .dropdown-panel {
+    display: block;
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  .features-dropdown .dropdown-panel.show {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* Мобильная версия */
+  @media (max-width: 991.98px) {
+    .features-dropdown .dropdown-panel {
+      display: none;
+      position: static;
+      width: 100%;
+      background: transparent;
+      box-shadow: none;
+      padding: 1rem;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+    .features-dropdown .dropdown-panel.show {
+      display: block;
+    }
+  }
 </style>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
@@ -383,5 +434,38 @@
         }
       });
     }
+  });
+  document.addEventListener("turbo:load", function() {
+    const featuresDropdown = document.querySelector(".features-dropdown");
+    const featuresToggle = featuresDropdown?.querySelector(".nav-link.dropdown-toggle");
+    const featuresPanel = featuresDropdown?.querySelector(".dropdown-panel");
+
+    if (featuresToggle && featuresPanel) {
+      featuresToggle.addEventListener("click", function(e) {
+        if (window.innerWidth < 992) {
+          e.preventDefault();
+
+          // Закрываем все открытые панели перед открытием новой
+          document.querySelectorAll(".dropdown-panel.show").forEach(panel => {
+            if (panel !== featuresPanel) panel.classList.remove("show");
+          });
+
+          // Переключаем текущее меню
+          featuresPanel.classList.toggle("show");
+        }
+      });
+    }
+
+    // Клик вне меню — закрывает панель
+    document.addEventListener("click", function(e) {
+      if (window.innerWidth < 992) {
+        const isInside = e.target.closest(".features-dropdown");
+        if (!isInside) {
+          document.querySelectorAll(".dropdown-panel.show").forEach(panel => {
+            panel.classList.remove("show");
+          });
+        }
+      }
+    });
   });
 </script>
